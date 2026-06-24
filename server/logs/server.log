@@ -1,0 +1,243 @@
+[2026-06-22 16:10:51] [INFO] 🚀 Cron Injector started. Adding unique URL batches every 20-30 seconds...
+[2026-06-22 16:10:51] [INFO] 🚀 Worker listening for deduplicated URL batches...
+[2026-06-22 16:10:51] [INFO] 🚀 API & Websockets running on port 3000
+[2026-06-22 16:11:20] [INFO] ⏱️ [Cron] Dispatched 1 unique URL searches for 1 total active trackers.
+[2026-06-22 16:11:20] [INFO] [Worker] Started processing job fffa8af508c3cc11a8946d3d182f1584 for URL: https://www.vinted.fr/api/v2/catalog/items?search_text=nike&order=newest_first
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike T-shirt sport homme S Ample noir mesh nsw
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Coupe-vent Nike Golf noir col V XXL – brodé VinSolutions / style sport
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike broek zwart
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Débardeur Nike Femme
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Windbreaker - Mit Klettverschluss Tasche vorne
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Jogginghose / Gr. M / schwarz / getragen
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike SB Force 58 Neuve jamais portée taille 40.5
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike tech fleece jogging bordeaux
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : 00s Nike Vintage Big Spellout Logo Oversized Hoodie
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike | Pullover | Dri-Fit | Pink
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike, tuta vintage Manchester United stagione 11/12, colori blu e nera. Taglia XL
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Shox weiß
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Air Jordan 1 mid léopard pointure 39 
+Jordan 1 Mid SE Leopard
+Jordan 1 Mid SE Leopard
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Performance Form
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Dbreak verde fluo e arancio misura 44
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Air Max Plus TN Triple Black Nuevas Talla 42
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Scarpe Nike huarache
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike air force
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Basket Nike
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Short de sport Nike Réversible | Taille XL | Bleu et Blanc Logo Brodé
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Felpa Nike
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike p6000 pointure 35
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : T-shirt Nike vert kaki / marron
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Short Chino Nike Vintage Homme Taille L W34 Kaki Olive Retro 80s 90s
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Sportschuhe/Fußballschuhe
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike sport shirt zwart
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Un chándal nike
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Trainingshose
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : scarpe Nike n.36.5
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Vintage Nike Jacke
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Veste Nike simple noir à zip taille L enfant
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Camiseta Nike NBA Golden State Warriors Talla L
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike DN8
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Zapatillas Nike Air Max Plus TN 'Triple Black'
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Dri-FIT Shorts Schwarz S Sport Training Gym Running
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : T-shirt Nike running
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Chaussure nike homme
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike voetbalschoenen maat 41
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : casquette bleu marine Nike
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike react vision
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Leggings Nike donna taglia XS colore grigio
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Casquette Nike tech bleu ciel
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Air force 1
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Dunk Low
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Dunk beige et blanche nike
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Leggings Nike taglia S colore nero
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Pullover
+[2026-06-22 16:11:21] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Leggings Nike donna taglia XS colore nero
+[2026-06-22 16:11:22] [WARN] [Discord] Rate limited (429). Pausing for 1967100ms... (Attempt 1/3)
+[2026-06-22 16:11:22] [WARN] [Discord] Rate limited (429). Pausing for 1904100ms... (Attempt 1/3)
+[2026-06-22 16:11:22] [WARN] [Discord] Rate limited (429). Pausing for 1607100ms... (Attempt 1/3)
+[2026-06-22 16:11:22] [WARN] [Discord] Rate limited (429). Pausing for 1865100ms... (Attempt 1/3)
+[2026-06-22 16:11:22] [WARN] [Discord] Rate limited (429). Pausing for 1853100ms... (Attempt 1/3)
+[2026-06-22 16:11:22] [WARN] [Discord] Rate limited (429). Pausing for 1850100ms... (Attempt 1/3)
+[2026-06-22 16:11:22] [WARN] [Discord] Rate limited (429). Pausing for 1833100ms... (Attempt 1/3)
+[2026-06-22 16:11:22] [WARN] [Discord] Rate limited (429). Pausing for 1829100ms... (Attempt 1/3)
+[2026-06-22 16:11:22] [WARN] [Discord] Rate limited (429). Pausing for 1813100ms... (Attempt 1/3)
+[2026-06-22 16:11:22] [WARN] [Discord] Rate limited (429). Pausing for 1814100ms... (Attempt 1/3)
+[2026-06-22 16:11:22] [WARN] [Discord] Rate limited (429). Pausing for 1797100ms... (Attempt 1/3)
+[2026-06-22 16:11:22] [WARN] [Discord] Rate limited (429). Pausing for 1780100ms... (Attempt 1/3)
+[2026-06-22 16:11:22] [WARN] [Discord] Rate limited (429). Pausing for 1767100ms... (Attempt 1/3)
+[2026-06-22 16:11:22] [WARN] [Discord] Rate limited (429). Pausing for 1764100ms... (Attempt 1/3)
+[2026-06-22 16:11:22] [WARN] [Discord] Rate limited (429). Pausing for 1758100ms... (Attempt 1/3)
+[2026-06-22 16:11:22] [WARN] [Discord] Rate limited (429). Pausing for 1731100ms... (Attempt 1/3)
+[2026-06-22 16:11:22] [WARN] [Discord] Rate limited (429). Pausing for 1732100ms... (Attempt 1/3)
+[2026-06-22 16:11:22] [WARN] [Discord] Rate limited (429). Pausing for 1727100ms... (Attempt 1/3)
+[2026-06-22 16:11:23] [WARN] [Discord] Rate limited (429). Pausing for 1704100ms... (Attempt 1/3)
+[2026-06-22 16:11:23] [WARN] [Discord] Rate limited (429). Pausing for 1699100ms... (Attempt 1/3)
+[2026-06-22 16:11:23] [WARN] [Discord] Rate limited (429). Pausing for 1665100ms... (Attempt 1/3)
+[2026-06-22 16:11:23] [WARN] [Discord] Rate limited (429). Pausing for 1663100ms... (Attempt 1/3)
+[2026-06-22 16:11:23] [WARN] [Discord] Rate limited (429). Pausing for 1645100ms... (Attempt 1/3)
+[2026-06-22 16:11:23] [WARN] [Discord] Rate limited (429). Pausing for 1622100ms... (Attempt 1/3)
+[2026-06-22 16:11:23] [WARN] [Discord] Rate limited (429). Pausing for 1608100ms... (Attempt 1/3)
+[2026-06-22 16:11:23] [WARN] [Discord] Rate limited (429). Pausing for 1961100ms... (Attempt 1/3)
+[2026-06-22 16:11:23] [WARN] [Discord] Rate limited (429). Pausing for 1936100ms... (Attempt 1/3)
+[2026-06-22 16:11:23] [WARN] [Discord] Rate limited (429). Pausing for 1901100ms... (Attempt 1/3)
+[2026-06-22 16:11:23] [WARN] [Discord] Rate limited (429). Pausing for 1896100ms... (Attempt 1/3)
+[2026-06-22 16:11:23] [WARN] [Discord] Rate limited (429). Pausing for 1867100ms... (Attempt 1/3)
+[2026-06-22 16:11:23] [WARN] [Discord] Rate limited (429). Pausing for 1852100ms... (Attempt 1/3)
+[2026-06-22 16:11:23] [WARN] [Discord] Rate limited (429). Pausing for 1841100ms... (Attempt 1/3)
+[2026-06-22 16:11:23] [WARN] [Discord] Rate limited (429). Pausing for 1837100ms... (Attempt 1/3)
+[2026-06-22 16:11:23] [WARN] [Discord] Rate limited (429). Pausing for 1824100ms... (Attempt 1/3)
+[2026-06-22 16:11:23] [WARN] [Discord] Rate limited (429). Pausing for 1811100ms... (Attempt 1/3)
+[2026-06-22 16:11:23] [WARN] [Discord] Rate limited (429). Pausing for 1793100ms... (Attempt 1/3)
+[2026-06-22 16:11:23] [WARN] [Discord] Rate limited (429). Pausing for 1781100ms... (Attempt 1/3)
+[2026-06-22 16:11:23] [WARN] [Discord] Rate limited (429). Pausing for 1766100ms... (Attempt 1/3)
+[2026-06-22 16:11:23] [WARN] [Discord] Rate limited (429). Pausing for 1689100ms... (Attempt 1/3)
+[2026-06-22 16:11:23] [WARN] [Discord] Rate limited (429). Pausing for 1702100ms... (Attempt 1/3)
+[2026-06-22 16:11:40] [INFO] ⏱️ [Cron] Dispatched 1 unique URL searches for 1 total active trackers.
+[2026-06-22 16:11:40] [INFO] [Worker] Started processing job fffa8af508c3cc11a8946d3d182f1584 for URL: https://www.vinted.fr/api/v2/catalog/items?search_text=nike&order=newest_first
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : T-shirt sport Nike noir - Logo brodé - 100% Dri-FIT - Taille L | TSN049
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike tech, zip Nike , gilet Nike gris
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Shirt schwarz Dri-Fit Herren L
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike runnig T-Shirt
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Dazzle Basketball Short Nike Vintage 2000s Bleu Marine Made in USA XXL
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Chelsea Anzug
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike T-shirt sport homme S Ample noir mesh nsw
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Coupe-vent Nike Golf noir col V XXL – brodé VinSolutions / style sport
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Short Nike miller Running taille M
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Pantalón Nike
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike broek zwart
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Débardeur Nike Femme
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Windbreaker - Mit Klettverschluss Tasche vorne
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Jogginghose / Gr. M / schwarz / getragen
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Pantalon Nike
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike SB Force 58 Neuve jamais portée taille 40.5
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Top Nike
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike tech fleece jogging bordeaux
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : 00s Nike Vintage Big Spellout Logo Oversized Hoodie
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike | Pullover | Dri-Fit | Pink
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike, tuta vintage Manchester United stagione 11/12, colori blu e nera. Taglia XL
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Shox weiß
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Air Jordan 1 mid léopard pointure 39 
+Jordan 1 Mid SE Leopard
+Jordan 1 Mid SE Leopard
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Crampon Nike mercurial
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Ensemble Nike Dri-FIT rose
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Short Nike cycliste
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : short nike running division
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Chaussures pour enfants
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Performance Form
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Dbreak verde fluo e arancio misura 44
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Débardeur XS Nike
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Air Max Plus TN Triple Black Nuevas Talla 42
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Scarpe Nike huarache
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike air force
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Pull Nike, tech, taille M. Authentique, tout neuf.
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Basket Nike
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Short de sport Nike Réversible | Taille XL | Bleu et Blanc Logo Brodé
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Air Max 90
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Beautiful and light shoes NK 44
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Pantalon Nike trail
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Felpa Nike
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike p6000 pointure 35
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : T-shirt Nike vert kaki / marron
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike SB Dunk low OG e-bay
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : T-shirt court Nike
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Taille 3/6 mois
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Maglia Rugby Nike Jaguares Argentina
+[2026-06-22 16:11:40] [INFO] 🎯 STRICT HIT! [nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Pantalón de Chándal Vintage Nike Track Pants - Azul Marino Talla M
+[2026-06-22 16:11:41] [WARN] [Discord] Rate limited (429). Pausing for 1965100ms... (Attempt 1/3)
+[2026-06-22 16:11:41] [WARN] [Discord] Rate limited (429). Pausing for 1957100ms... (Attempt 1/3)
+[2026-06-22 16:11:41] [WARN] [Discord] Rate limited (429). Pausing for 1954100ms... (Attempt 1/3)
+[2026-06-22 16:11:41] [WARN] [Discord] Rate limited (429). Pausing for 1608100ms... (Attempt 1/3)
+[2026-06-22 16:11:41] [WARN] [Discord] Rate limited (429). Pausing for 1922100ms... (Attempt 1/3)
+[2026-06-22 16:11:41] [WARN] [Discord] Rate limited (429). Pausing for 1922100ms... (Attempt 1/3)
+[2026-06-22 16:11:41] [WARN] [Discord] Rate limited (429). Pausing for 1909100ms... (Attempt 1/3)
+[2026-06-22 16:11:41] [WARN] [Discord] Rate limited (429). Pausing for 1893100ms... (Attempt 1/3)
+[2026-06-22 16:11:41] [WARN] [Discord] Rate limited (429). Pausing for 1888100ms... (Attempt 1/3)
+[2026-06-22 16:11:41] [WARN] [Discord] Rate limited (429). Pausing for 1895100ms... (Attempt 1/3)
+[2026-06-22 16:11:41] [WARN] [Discord] Rate limited (429). Pausing for 1861100ms... (Attempt 1/3)
+[2026-06-22 16:11:41] [WARN] [Discord] Rate limited (429). Pausing for 1859100ms... (Attempt 1/3)
+[2026-06-22 16:11:41] [WARN] [Discord] Rate limited (429). Pausing for 1861100ms... (Attempt 1/3)
+[2026-06-22 16:11:41] [WARN] [Discord] Rate limited (429). Pausing for 1853100ms... (Attempt 1/3)
+[2026-06-22 16:11:41] [WARN] [Discord] Rate limited (429). Pausing for 1834100ms... (Attempt 1/3)
+[2026-06-22 16:11:41] [WARN] [Discord] Rate limited (429). Pausing for 1830100ms... (Attempt 1/3)
+[2026-06-22 16:11:41] [WARN] [Discord] Rate limited (429). Pausing for 1822100ms... (Attempt 1/3)
+[2026-06-22 16:11:41] [WARN] [Discord] Rate limited (429). Pausing for 1823100ms... (Attempt 1/3)
+[2026-06-22 16:11:41] [WARN] [Discord] Rate limited (429). Pausing for 1814100ms... (Attempt 1/3)
+[2026-06-22 16:11:41] [WARN] [Discord] Rate limited (429). Pausing for 1817100ms... (Attempt 1/3)
+[2026-06-22 16:11:41] [WARN] [Discord] Rate limited (429). Pausing for 1799100ms... (Attempt 1/3)
+[2026-06-22 16:11:41] [WARN] [Discord] Rate limited (429). Pausing for 1794100ms... (Attempt 1/3)
+[2026-06-22 16:11:41] [WARN] [Discord] Rate limited (429). Pausing for 1782100ms... (Attempt 1/3)
+[2026-06-22 16:11:41] [WARN] [Discord] Rate limited (429). Pausing for 1772100ms... (Attempt 1/3)
+[2026-06-22 16:11:41] [WARN] [Discord] Rate limited (429). Pausing for 1768100ms... (Attempt 1/3)
+[2026-06-22 16:11:41] [WARN] [Discord] Rate limited (429). Pausing for 1767100ms... (Attempt 1/3)
+[2026-06-22 16:11:41] [WARN] [Discord] Rate limited (429). Pausing for 1739100ms... (Attempt 1/3)
+[2026-06-22 16:11:42] [WARN] [Discord] Rate limited (429). Pausing for 1739100ms... (Attempt 1/3)
+[2026-06-22 16:11:42] [WARN] [Discord] Rate limited (429). Pausing for 1722100ms... (Attempt 1/3)
+[2026-06-22 16:11:42] [WARN] [Discord] Rate limited (429). Pausing for 1739100ms... (Attempt 1/3)
+[2026-06-22 16:11:42] [WARN] [Discord] Rate limited (429). Pausing for 1708100ms... (Attempt 1/3)
+[2026-06-22 16:11:42] [WARN] [Discord] Rate limited (429). Pausing for 1704100ms... (Attempt 1/3)
+[2026-06-22 16:11:42] [WARN] [Discord] Rate limited (429). Pausing for 1675100ms... (Attempt 1/3)
+[2026-06-22 16:11:42] [WARN] [Discord] Rate limited (429). Pausing for 1675100ms... (Attempt 1/3)
+[2026-06-22 16:11:42] [WARN] [Discord] Rate limited (429). Pausing for 1675100ms... (Attempt 1/3)
+[2026-06-22 16:11:42] [WARN] [Discord] Rate limited (429). Pausing for 1670100ms... (Attempt 1/3)
+[2026-06-22 16:11:42] [WARN] [Discord] Rate limited (429). Pausing for 1657100ms... (Attempt 1/3)
+[2026-06-22 16:11:42] [WARN] [Discord] Rate limited (429). Pausing for 1652100ms... (Attempt 1/3)
+[2026-06-22 16:11:42] [WARN] [Discord] Rate limited (429). Pausing for 1647100ms... (Attempt 1/3)
+[2026-06-22 16:11:42] [WARN] [Discord] Rate limited (429). Pausing for 1624100ms... (Attempt 1/3)
+[2026-06-22 16:11:42] [WARN] [Discord] Rate limited (429). Pausing for 1852100ms... (Attempt 1/3)
+[2026-06-22 16:12:19] [INFO] 🚀 Cron Injector started. Adding unique URL batches every 20-30 seconds...
+[2026-06-22 16:12:19] [INFO] 🚀 Worker listening for deduplicated URL batches...
+[2026-06-22 16:12:19] [INFO] 🚀 API & Websockets running on port 3000
+[2026-06-22 16:12:40] [INFO] ⏱️ [Cron] Dispatched 1 unique URL searches for 1 total active trackers.
+[2026-06-22 16:12:40] [INFO] [Worker] Started processing job 753bfb1ce42b282268cd78325e3d520c for URL: https://www.vinted.fr/api/v2/catalog/items?search_text=Nike&order=newest_first
+[2026-06-22 16:12:41] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Shorts Gris Jaspeado Sport Casual Running Training Gym Retro Verano Talla M
+[2026-06-22 16:12:41] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Dri-FIT homme (M/L) t-shirt bleu/blanc rayé neuf – coupe sportive technique
+[2026-06-22 16:12:42] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Sport- Langarmshirt
+[2026-06-22 16:12:42] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike air force one
+[2026-06-22 16:12:42] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Track Jacket Bomber Parachute Y2K Premium Limited Edition Vintage 90s
+[2026-06-22 16:12:42] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Dri-FIT demi-zip bleu marine
+[2026-06-22 16:12:43] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Air Max 95 Grau/Schwarz Neon – Neu & ungetragen – Gr. 42
+[2026-06-22 16:12:43] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike England Trikot Gr M Fußball Herren 2024 Soccer
+[2026-06-22 16:12:43] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Hellblaue Nike Sneaker
+[2026-06-22 16:12:43] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike- Great condition
+[2026-06-22 16:12:44] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Air Jordan 1 Mid Court Purple Noir Blanc Violet – T35
+[2026-06-22 16:12:44] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Tech joggingbroek
+[2026-06-22 16:12:44] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Short Nike gris clair – Taille à préciser – Très bon état
+[2026-06-22 16:12:44] [WARN] [Discord] Rate limited (429). Pausing for 1690100ms... (Attempt 1/3)
+[2026-06-22 16:40:55] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Sweat Nike gris col rond L
+[2026-06-22 16:40:55] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Baskets Nike Air Max 95
+[2026-06-22 16:40:56] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Air Max Sc neuf jamais mise
+[2026-06-22 16:40:56] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Rosie one DMB racer blue
+[2026-06-22 16:40:56] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Air Jordan 1 Low Bred Toe Rouge Noir Blanc – T36
+[2026-06-22 16:40:56] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Revolution 6, Sportschuhe, Sneaker, grau Gr. 47
+[2026-06-22 16:40:57] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Short Running Nike Vintage Homme Taille XL Mauve Noir Pattern Retro 90s
+[2026-06-22 16:40:57] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Air Max 97/BW "Metallic Silver Persian Violet" size 42,5 new
+[2026-06-22 16:40:57] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Cortez sneakers baby blue size 39
+[2026-06-22 16:40:58] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Short cargo Nike SB skateboarding blanc avec ceinture taille medium.
+[2026-06-22 16:40:58] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : T-shirt Nike Germania Christoph Metzelder
+[2026-06-22 16:40:58] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Chaussures Nike camel/black
+[2026-06-22 16:40:59] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Maillot FC Barcelone 1998-99 Nike floqué Luis Enrique 21 - XL
+[2026-06-22 16:40:59] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Pro Compression Short Noir #short24
+[2026-06-22 16:40:59] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Air Force 1 Low bordeaux/wit – maat 38,5 EU
+[2026-06-22 16:40:59] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Scarpe Nike running
+[2026-06-22 16:41:00] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Chaussure Nike ( TN utility )
+[2026-06-22 16:41:00] [WARN] [Discord] Rate limited (429). Pausing for 1615100ms... (Attempt 1/3)
+[2026-06-22 17:07:55] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Chaussure Nike
+[2026-06-22 17:07:56] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : T shirt nike
+[2026-06-22 17:07:56] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Air Jordan 1 Mid GS Black / White / University Gold
+[2026-06-22 17:07:56] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Camiseta Nike manga corta
+[2026-06-22 17:07:56] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Shirt Nike Gr.S
+[2026-06-22 17:07:57] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Mercurial Superfly Academy
+[2026-06-22 17:07:57] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike SB Dunk low OG e-bay
+[2026-06-22 17:07:57] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Space-Dye Grey Crew Neck Training Tee – Short Sleeve
+[2026-06-22 17:07:58] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Basket court borough low 2 36
+[2026-06-22 17:07:58] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Jogging nike
+[2026-06-22 17:07:58] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Court Vision low - beige/creme
+[2026-06-22 17:07:59] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike Trainingsjacke | FC Barcelona Trackjacket | Größe XS |Blau| Vintage 2000s
+[2026-06-22 17:07:59] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : T-shirt sport Nike noir - Logo brodé - 100% Dri-FIT - Taille L | TSN049
+[2026-06-22 17:07:59] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike trainingspak
+[2026-06-22 17:07:59] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Nike vomero plus 37,5 mujer fucsia
+[2026-06-22 17:08:00] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : 3 Packs de 3 Paires Chaussettes Nike Everyday Dri-FIT 38-42
+[2026-06-22 17:08:00] [INFO] 🎯 STRICT HIT! [Nike] for User e3bdfba1-8039-4c33-ab4b-34a4ee7a16d4 : Sweat à capuche Nike zippé bleu marine – Taille M – Grand logo dos
+[2026-06-22 17:08:00] [WARN] [Discord] Rate limited (429). Pausing for 1600100ms... (Attempt 1/3)
